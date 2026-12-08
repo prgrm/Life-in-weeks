@@ -2,360 +2,209 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Your life in weeks</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23151826'/%3E%3Crect x='3' y='3' width='4' height='4' rx='0.8' fill='%236ea8ff'/%3E%3Crect x='8.5' y='3' width='4' height='4' rx='0.8' fill='%236ea8ff'/%3E%3Crect x='14' y='3' width='4' height='4' rx='0.8' fill='%236ea8ff'/%3E%3Crect x='19.5' y='3' width='4' height='4' rx='0.8' fill='%236ea8ff'/%3E%3Crect x='25' y='3' width='4' height='4' rx='0.8' fill='%236ea8ff'/%3E%3Crect x='3' y='8.5' width='4' height='4' rx='0.8' fill='%236ea8ff'/%3E%3Crect x='8.5' y='8.5' width='4' height='4' rx='0.8' fill='%236ea8ff'/%3E%3Crect x='14' y='8.5' width='4' height='4' rx='0.8' fill='%236ea8ff'/%3E%3Crect x='19.5' y='8.5' width='4' height='4' rx='0.8' fill='%236fcf9f'/%3E%3Crect x='25' y='8.5' width='4' height='4' rx='0.8' fill='%236fcf9f'/%3E%3Crect x='3' y='14' width='4' height='4' rx='0.8' fill='%236fcf9f'/%3E%3Crect x='8.5' y='14' width='4' height='4' rx='0.8' fill='%236fcf9f'/%3E%3Crect x='14' y='14' width='4' height='4' rx='0.8' fill='%236fcf9f'/%3E%3Crect x='19.5' y='14' width='4' height='4' rx='0.8' fill='%236fcf9f'/%3E%3Crect x='25' y='14' width='4' height='4' rx='0.8' fill='%23f0b45a'/%3E%3Crect x='3' y='19.5' width='4' height='4' rx='0.8' fill='%23f0b45a'/%3E%3Crect x='8.5' y='19.5' width='4' height='4' rx='0.8' fill='%23f0b45a'/%3E%3Crect x='14' y='19.5' width='4' height='4' rx='0.8' fill='%23f0b45a'/%3E%3Crect x='19.5' y='19.5' width='4' height='4' rx='0.8' fill='%23e8e6f2'/%3E%3Crect x='25' y='19.5' width='4' height='4' rx='0.8' fill='%233a4166'/%3E%3Crect x='3' y='25' width='4' height='4' rx='0.8' fill='%233a4166'/%3E%3Crect x='8.5' y='25' width='4' height='4' rx='0.8' fill='%233a4166'/%3E%3Crect x='14' y='25' width='4' height='4' rx='0.8' fill='%233a4166'/%3E%3Crect x='19.5' y='25' width='4' height='4' rx='0.8' fill='%233a4166'/%3E%3Crect x='25' y='25' width='4' height='4' rx='0.8' fill='%233a4166'/%3E%3Ccircle cx='5' cy='16' r='2.6' fill='%23e27a9b'/%3E%3Crect x='19.5' y='19.5' width='4' height='4' rx='0.8' fill='%23e8e6f2' stroke='%238fb4ff' stroke-width='0.9'/%3E%3C/svg%3E">
-<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Pages</title>
 <style>
-:root{color-scheme:dark;--bg:#151826;--panel:#1d2133;--line:#2d3350;--text:#e8e6f2;--muted:#9096b3;--empty:#2e3453;--accent:#8fb4ff;--serif:'Fraunces',Georgia,serif;--sans:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-*{box-sizing:border-box}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 var(--sans)}
-.wrap{max-width:1180px;margin:0 auto;padding:24px 16px 48px}
-h1{font:700 clamp(28px,5vw,44px)/1.1 var(--serif);margin:0 0 6px}
-h2{font:500 18px/1.2 var(--serif);margin:0 0 12px}
-.sub{color:var(--muted);margin:0 0 24px}
-.layout{display:grid;gap:24px}
-.side{order:-1}
-@media(min-width:960px){.layout{grid-template-columns:minmax(0,1fr) 340px;align-items:start}.side{order:0;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
-label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
-input,select,button{font:inherit;color:var(--text);background:#262b44;border:1px solid var(--line);border-radius:6px;padding:7px 9px;min-width:0}
-input[type=color]{padding:2px;width:38px;height:34px;flex:none;cursor:pointer}
-button{cursor:pointer}
-button:hover{border-color:var(--accent)}
-.primary{background:var(--accent);color:#10142a;border-color:var(--accent);font-weight:600}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.line{display:flex;gap:8px;align-items:center;margin-bottom:8px}
-.line input[type=text],.line input[type=date],.line input[type=number]{flex:1}
-.item+.item{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
-.x{padding:6px 10px;color:var(--muted)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.empty,.note{color:var(--muted);margin:0 0 10px;font-size:14px}
-.btns{display:flex;gap:8px;flex-wrap:wrap}
-.info{min-height:3em;margin:0 0 12px}
-.stat{color:var(--muted);font-size:13px}
-.scroller{overflow-x:auto;padding-bottom:6px}
-.grid{min-width:440px;display:flex;flex-direction:column;gap:2px;position:relative;padding-top:18px}
-.row{display:flex;align-items:center;gap:6px}
-.age{width:22px;flex:none;text-align:right;font-size:10px;color:var(--muted)}
-.weeks{flex:1;display:grid;grid-template-columns:repeat(52,1fr);gap:2px}
-.w{display:block;aspect-ratio:1;border-radius:1.5px;background:var(--empty)}
-.w.f{opacity:.35}
-.w.now{background:var(--text);outline:2px solid var(--accent);outline-offset:1px;position:relative;z-index:1}
-.w.e{border-radius:50%;transform:scale(1.04);position:relative;z-index:1}
-.w.f.e{opacity:.85}
-@media(max-width:600px){.grid,.weeks{gap:1px}}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;color:var(--muted);font-size:13px}
-.sw{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
-.sw.c{border-radius:50%}
-.lbl{position:absolute;left:0;top:0;z-index:2;pointer-events:none;white-space:nowrap;max-width:220px;overflow:hidden;text-overflow:ellipsis;font:600 11px/1.3 var(--sans);padding:1px 6px;background:rgba(21,24,38,.92);border-left:3px solid var(--accent);border-radius:3px;color:var(--text)}
-#tip{position:fixed;z-index:10;pointer-events:none;white-space:pre-line;max-width:260px;background:#0f1220;border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13px;line-height:1.4;box-shadow:0 4px 14px rgba(0,0,0,.45)}
-#tip[hidden]{display:none}
-.chk{display:flex;align-items:center;gap:8px;color:var(--text);font-size:14px;margin-bottom:12px;cursor:pointer}
-.chk input{flex:none;width:16px;height:16px;padding:0;accent-color:var(--accent)}
+  :root {
+    --bg: #000;
+    --green: #00ff41;
+    --mid: #00b82e;
+    --dim: #0a7a22;
+    --glow: rgba(0, 255, 65, .5);
+    --font: ui-monospace, "Cascadia Code", "SF Mono", Consolas, "Courier New", monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--green);
+    font-family: var(--font);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  #rain { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; }
+
+  main {
+    position: relative; z-index: 1;
+    width: 100%; max-width: 760px;
+    padding: 40px 32px 32px;
+    background: rgba(0, 0, 0, .78);
+    border: 1px solid var(--dim);
+    box-shadow: 0 0 40px rgba(0, 255, 65, .15), inset 0 0 30px rgba(0, 255, 65, .05);
+  }
+  h1 {
+    margin: 0 0 6px;
+    font-size: clamp(1.8rem, 6vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: .02em;
+    text-shadow: 0 0 12px var(--glow);
+  }
+  .subtitle { margin: 0 0 36px; color: var(--mid); }
+  .subtitle::after {
+    content: "_";
+    margin-left: 2px;
+    animation: blink 1s steps(1) infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+  }
+  .tile {
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+    padding: 24px 14px 20px;
+    color: var(--green);
+    text-decoration: none;
+    border: 1px solid var(--dim);
+    background: rgba(0, 20, 5, .6);
+    transition: background .15s, color .15s, box-shadow .15s, border-color .15s;
+  }
+  .tile:hover, .tile:focus-visible {
+    background: var(--green);
+    color: #001a06;
+    border-color: var(--green);
+    box-shadow: 0 0 24px var(--glow);
+    outline: none;
+  }
+  .tile:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .icon {
+    display: grid; place-items: center;
+    width: 72px; height: 72px; margin-bottom: 16px;
+    font-size: 2.4rem; line-height: 1;
+    border: 1px solid currentColor;
+    text-shadow: 0 0 10px var(--glow);
+  }
+  .icon img { width: 44px; height: 44px; object-fit: contain; }
+  .name { font-size: 1.1rem; font-weight: 700; }
+  .desc { margin-top: 6px; font-size: .82rem; color: var(--mid); }
+  .tile:hover .desc, .tile:focus-visible .desc { color: #003d0f; }
+
+  footer { margin-top: 32px; font-size: .78rem; color: var(--dim); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .subtitle::after { animation: none; }
+    .tile { transition: none; }
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>Your life in weeks</h1>
-  <p class="sub">Each square is one week. Each row is one year of life.</p>
-  <div class="layout">
-    <main>
-      <p class="info" id="info" aria-live="polite">Hover or tap a square to see its dates.</p>
-      <div class="scroller"><div class="grid" id="grid"></div></div>
-      <div class="legend" id="legend"></div>
-      <p class="stat" id="stat"></p>
-    </main>
-    <aside class="side">
-      <section class="panel">
-        <h2>About you</h2>
-        <div class="two">
-          <div><label for="birth">Birth date</label><input type="date" id="birth" min="1900-01-01"></div>
-          <div><label for="years">Years to show</label><input type="number" id="years" min="1" max="120" step="1"></div>
-        </div>
-      </section>
-      <section class="panel">
-        <h2>Life phases</h2>
-        <div id="phases"></div>
-        <button type="button" id="addPhase">Add phase</button>
-      </section>
-      <section class="panel">
-        <h2>Major events</h2>
-        <label class="chk"><input type="checkbox" id="showTitles" checked> Show event titles on the grid</label>
-        <div id="events"></div>
-        <button type="button" id="addEvent">Add event</button>
-      </section>
-      <section class="panel">
-        <h2>Share as an image</h2>
-        <p class="note">Creates a tall infographic of your grid, sized for social media and WhatsApp.</p>
-        <div class="btns">
-          <button type="button" class="primary" id="imgDownload">Download image</button>
-          <button type="button" id="imgShare" hidden>Share image</button>
-        </div>
-        <p class="note" id="imgMsg" role="status" style="margin-top:10px"></p>
-      </section>
-      <section class="panel">
-        <h2>Save and load</h2>
-        <p class="note">Your information stays in this browser. Export a text file to keep it or move it to another device.</p>
-        <div class="btns">
-          <button type="button" class="primary" id="export">Export file</button>
-          <button type="button" id="importBtn">Import file</button>
-          <input type="file" id="import" accept=".txt,text/plain" hidden>
-        </div>
-        <p class="note" id="msg" role="status" style="margin-top:10px"></p>
-      </section>
-    </aside>
-  </div>
-</div>
-<div id="tip" role="tooltip" hidden></div>
+
+<canvas id="rain" aria-hidden="true"></canvas>
+
+<main>
+  <h1 id="site-title"></h1>
+  <p class="subtitle" id="site-subtitle"></p>
+  <nav class="grid" id="grid" aria-label="My pages"></nav>
+  <footer id="site-footer"></footer>
+</main>
+
 <script>
-const $=s=>document.querySelector(s),DAY=864e5,DRE=/^\d{4}-\d{2}-\d{2}$/;
-const PAL=['#6ea8ff','#f0b45a','#6fcf9f','#e27a9b','#a58be0','#4fc3d1'];
-let S={version:1,birthDate:'',years:90,phases:[],events:[]},R=[],EV=new Map();
-
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const parse=s=>DRE.test(s)?s.split('-').map((v,i)=>i===1?+v-1:+v):null;
-const bd=(b,r)=>Date.UTC(b[0]+r,b[1],b[2]);
-const fmt=ms=>new Date(ms).toLocaleDateString(undefined,{timeZone:'UTC',dateStyle:'medium'});
-const evLabel=e=>{const d=parse(e.date),n=e.weeks||1;return[d?fmt(Date.UTC(...d)):'',n>1?n+' weeks':''].filter(Boolean).join(', ')};
-const hit=(x,b,r,c)=>{const st=bd(b,r)+c*7*DAY,en=c===51?bd(b,r+1):st+7*DAY;return st<x.e&&en>x.s};
-
-function norm(o){
-  if(!o||typeof o!=='object')throw new Error('bad file');
-  const hex=c=>/^#[0-9a-f]{6}$/i.test(c)?c:PAL[0];
-  return{version:1,
-    showTitles:o.showTitles!==false,
-    birthDate:DRE.test(o.birthDate)?o.birthDate:'',
-    years:Math.min(120,Math.max(1,parseInt(o.years)||90)),
-    phases:(Array.isArray(o.phases)?o.phases:[]).map(p=>({name:String(p.name||'').slice(0,60),color:hex(p.color),mode:p.mode==='ages'?'ages':'dates',start:String(p.start??'').slice(0,10),end:String(p.end??'').slice(0,10)})),
-    events:(Array.isArray(o.events)?o.events:[]).map(e=>({name:String(e.name||'').slice(0,60),color:hex(e.color),date:DRE.test(e.date)?e.date:'',weeks:Math.min(520,Math.max(1,parseInt(e.weeks)||1))}))};
-}
-function save(){try{localStorage.setItem('life-in-weeks',JSON.stringify(S))}catch(e){}}
-
-function ranges(b){
-  return S.phases.map(p=>{
-    let s,e;
-    if(p.mode==='ages'){const a=parseInt(p.start),z=parseInt(p.end);if(isNaN(a))return null;s=bd(b,a);e=isNaN(z)?Infinity:bd(b,z)}
-    else{const a=parse(p.start),z=parse(p.end);if(!a)return null;s=Date.UTC(...a);e=z?Date.UTC(...z)+DAY:Infinity}
-    return{p,s,e};
-  }).filter(Boolean);
-}
-function pos(b,ds){
-  const d=parse(ds);if(!d)return null;
-  let r=d[0]-b[0];if(d[1]<b[1]||(d[1]===b[1]&&d[2]<b[2]))r--;
-  if(r<0||r>=S.years)return null;
-  return[r,Math.min(51,Math.floor((Date.UTC(...d)-bd(b,r))/(7*DAY)))];
-}
-
-function drawGrid(){
-  const b=parse(S.birthDate),now=Date.now();
-  R=b?ranges(b):[];EV=new Map();
-  if(b)S.events.forEach(ev=>{const q=pos(b,ev.date);if(q)for(let k=q[0]*52+q[1],n=ev.weeks||1,i=0;i<n&&k+i<S.years*52;i++)EV.set(k+i,ev)});
-  let h='',lived=0;
-  for(let r=0;r<S.years;r++){
-    h+=`<div class="row"><span class="age">${r%5===0?r:''}</span><div class="weeks">`;
-    for(let c=0;c<52;c++){
-      let cls='w',col='';
-      if(b){
-        const st=bd(b,r)+c*7*DAY,en=c===51?bd(b,r+1):st+7*DAY;
-        R.forEach(x=>{if(hit(x,b,r,c))col=x.p.color});
-        if(now<st)cls+=' f';else{lived++;if(now<en)cls+=' now'}
-      }
-      const ev=EV.get(r*52+c);if(ev){col=ev.color;cls+=' e'}
-      h+=`<i class="${cls}" data-r="${r}" data-c="${c}"${col?` style="background:${col}"`:''}></i>`;
-    }
-    h+='</div></div>';
-  }
-  $('#grid').innerHTML=h;placeLabels();
-  const lg=[];
-  S.phases.filter(p=>p.name.trim()).forEach(p=>lg.push(`<span><span class="sw" style="background:${p.color}"></span>${esc(p.name)}</span>`));
-  S.events.filter(e=>e.name.trim()).forEach(e=>lg.push(`<span><span class="sw c" style="background:${e.color}"></span>${esc(e.name)}${evLabel(e)?' ('+esc(evLabel(e))+')':''}</span>`));
-  lg.push('<span><span class="sw" style="background:var(--text);outline:2px solid var(--accent)"></span>This week</span>');
-  $('#legend').innerHTML=lg.join('');
-  $('#stat').textContent=b?`${lived.toLocaleString()} of ${(S.years*52).toLocaleString()} weeks lived (${Math.min(100,Math.round(lived/(S.years*52)*100))}%).`:'Enter your birth date to see weeks lived and to color phases and events.';
-}
-
-function drawForm(){
-  $('#phases').innerHTML=S.phases.map((p,i)=>{
-    const t=p.mode==='ages'?'number" min="0" max="120" step="1':'date';
-    return `<div class="item" data-k="phases" data-i="${i}">
-      <div class="line"><input type="color" data-f="color" value="${p.color}" aria-label="Phase color"><input type="text" data-f="name" value="${esc(p.name)}" placeholder="Phase name" aria-label="Phase name"><button type="button" class="x" data-del aria-label="Remove phase">✕</button></div>
-      <div class="line"><select data-f="mode" aria-label="Define phase by"><option value="dates"${p.mode==='dates'?' selected':''}>Dates</option><option value="ages"${p.mode==='ages'?' selected':''}>Ages</option></select>
-      <input type="${t}" data-f="start" value="${esc(p.start)}" aria-label="Phase start"><span>to</span><input type="${t}" data-f="end" value="${esc(p.end)}" aria-label="Phase end"></div></div>`}).join('')
-    ||'<p class="empty">No phases yet. Add one for school, a job, a city you lived in.</p>';
-  $('#events').innerHTML=S.events.map((v,i)=>`<div class="item" data-k="events" data-i="${i}">
-      <div class="line"><input type="color" data-f="color" value="${v.color}" aria-label="Event color"><input type="text" data-f="name" value="${esc(v.name)}" placeholder="Event name" aria-label="Event name"><button type="button" class="x" data-del aria-label="Remove event">✕</button></div>
-      <div class="line"><input type="date" data-f="date" value="${esc(v.date)}" aria-label="Event date"><input type="number" data-f="weeks" value="${v.weeks||1}" min="1" max="520" step="1" style="flex:0 0 76px" aria-label="Weeks to mark"><span>weeks</span></div></div>`).join('')
-    ||'<p class="empty">No events yet. Add a move, a graduation, a wedding.</p>';
-}
-function sync(){$('#birth').value=S.birthDate;$('#years').value=S.years;$('#showTitles').checked=S.showTitles!==false;drawForm();drawGrid();save()}
-
-document.addEventListener('input',e=>{
-  const f=e.target.dataset.f,it=e.target.closest('.item');
-  if(!f||!it)return;
-  const o=S[it.dataset.k][+it.dataset.i];o[f]=f==='weeks'?Math.min(520,Math.max(1,parseInt(e.target.value)||1)):e.target.value;
-  if(f==='mode'){o.start=o.end='';drawForm()}
-  drawGrid();save();
-});
-document.addEventListener('click',e=>{
-  const it=e.target.closest('.item');
-  if(e.target.closest('[data-del]')&&it){S[it.dataset.k].splice(+it.dataset.i,1);drawForm();drawGrid();save()}
-});
-$('#addPhase').onclick=()=>{S.phases.push({name:'',color:PAL[S.phases.length%PAL.length],mode:'dates',start:'',end:''});drawForm();save()};
-$('#addEvent').onclick=()=>{S.events.push({name:'',color:PAL[(S.events.length+3)%PAL.length],date:'',weeks:1});drawForm();save()};
-$('#birth').oninput=e=>{S.birthDate=DRE.test(e.target.value)?e.target.value:'';drawGrid();save()};
-$('#showTitles').onchange=e=>{S.showTitles=e.target.checked;placeLabels();save()};
-$('#years').oninput=e=>{const n=parseInt(e.target.value);if(n>=1&&n<=120){S.years=n;drawGrid();save()}};
-
-function info(e){
-  const t=e.target.closest('.w');if(!t)return;
-  const r=+t.dataset.r,c=+t.dataset.c,b=parse(S.birthDate);
-  const p=[`Week ${(r*52+c+1).toLocaleString()} from birth`,`Age ${r}`];
-  if(b){
-    p.push(`week of ${fmt(bd(b,r)+c*7*DAY)}`);
-    const ph=R.filter(x=>hit(x,b,r,c)).pop();
-    if(ph)p.push(ph.p.name||'Unnamed phase');
-    const ev=EV.get(r*52+c);if(ev)p.push(ev.name||'Unnamed event');
-  }
-  $('#info').textContent=p.join(' · ');
-  const tip=$('#tip');tip.textContent=p.join('\n');tip.hidden=false;
-  tipMove(e);
-}
-function tipMove(e){
-  const tip=$('#tip');if(tip.hidden)return;
-  let x=e.clientX+14,y=e.clientY+14;
-  if(x+tip.offsetWidth>innerWidth-8)x=e.clientX-tip.offsetWidth-14;
-  if(y+tip.offsetHeight>innerHeight-8)y=e.clientY-tip.offsetHeight-14;
-  tip.style.left=Math.max(4,x)+'px';tip.style.top=Math.max(4,y)+'px';
-}
-function placeLabels(){
-  const g=$('#grid');g.querySelectorAll('.lbl').forEach(n=>n.remove());
-  if(S.showTitles===false)return;
-  const gr=g.getBoundingClientRect(),seen=new Set();
-  EV.forEach((ev,k)=>{
-    if(seen.has(ev))return;seen.add(ev);
-    if(!ev.name.trim())return;
-    const sq=g.querySelector(`.w[data-r="${Math.floor(k/52)}"][data-c="${k%52}"]`);if(!sq)return;
-    const sr=sq.getBoundingClientRect(),l=document.createElement('span');
-    l.className='lbl';l.textContent=ev.name.trim();l.style.borderLeftColor=ev.color;
-    g.appendChild(l);
-    const w=l.offsetWidth,h=l.offsetHeight;
-    l.style.left=Math.max(0,Math.min(sr.left-gr.left+sr.width/2-w/2,g.clientWidth-w))+'px';
-    l.style.top=(sr.top-gr.top-h-3)+'px';
-  });
-}
-addEventListener('resize',()=>requestAnimationFrame(placeLabels));
-$('#grid').addEventListener('mouseover',info);
-$('#grid').addEventListener('mousemove',e=>{if(e.target.closest('.w'))tipMove(e)});
-$('#grid').addEventListener('mouseleave',()=>{$('#tip').hidden=true});
-$('#grid').addEventListener('click',info);
-document.addEventListener('click',e=>{if(!e.target.closest('#grid'))$('#tip').hidden=true});
-
-async function saveFile(name,blob){
-  let d=null;
-  try{if(window.claude&&window.claude.use)d=await window.claude.use('downloads')}catch(e){}
-  if(d){await d.save({filename:name,data:blob});return}
-  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
-  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
-}
-$('#export').onclick=async()=>{
-  try{
-    await saveFile('life-in-weeks.txt',new Blob([JSON.stringify(S,null,2)],{type:'text/plain'}));
-    $('#msg').textContent='Exported life-in-weeks.txt.';
-  }catch(err){$('#msg').textContent=err&&err.code==='declined'?'':'Couldn’t export the file. Try again.'}
-};
-$('#importBtn').onclick=()=>$('#import').click();
-$('#import').onchange=async e=>{
-  const f=e.target.files[0];if(!f)return;
-  try{S=norm(JSON.parse(await f.text()));sync();$('#msg').textContent=`Imported ${f.name}.`}
-  catch(err){$('#msg').textContent='That file couldn’t be read. Choose a .txt file exported from this site.'}
-  e.target.value='';
+/* ==========================================================
+   EDIT HERE
+   Change the site text, or add / remove / rename pages below.
+   ========================================================== */
+const SITE = {
+  title:    "Welcome",
+  subtitle: "Pick a page to enter",
+  footer:   "Hosted on GitHub Pages"
 };
 
-async function makeImage(){
-  const b=parse(S.birthDate);
-  try{await document.fonts.load('700 64px Fraunces')}catch(e){}
-  const W=1080,P=56,LW=36,gx=P+LW,pitch=(W-P*2-LW)/52,sq=pitch*.78,top=250;
-  const SERIF='Fraunces,Georgia,serif',SANS="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif";
-  const cv=document.createElement('canvas'),x=cv.getContext('2d');
-  const items=[];
-  S.phases.filter(p=>p.name.trim()).forEach(p=>items.push({n:p.name.trim(),c:p.color}));
-  S.events.filter(e=>e.name.trim()).forEach(e=>items.push({n:e.name.trim()+(evLabel(e)?' ('+evLabel(e)+')':''),c:e.color,round:1}));
-  items.push({n:'This week',c:'#e8e6f2',now:1});
-  x.font='22px '+SANS;
-  let lx=P,L=0;
-  items.forEach(it=>{const w=30+x.measureText(it.n).width;if(lx+w>W-P&&lx>P){lx=P;L++}it.x=lx;it.l=L;lx+=w+26});
-  const legY=top+S.years*pitch+56,H=Math.round(legY+L*40+60);
-  cv.width=W;cv.height=H;
-  const box=(px,py,s,rad)=>{x.beginPath();if(x.roundRect)x.roundRect(px,py,s,s,rad);else x.rect(px,py,s,s);x.fill()};
-  const dot=(px,py,rad)=>{x.beginPath();x.arc(px,py,rad,0,Math.PI*2);x.fill()};
-  x.fillStyle='#151826';x.fillRect(0,0,W,H);
-  const now=Date.now();let lived=0,cur=null;
-  x.textAlign='right';x.font='13px '+SANS;
-  for(let r=0;r<S.years;r++){
-    const y=top+r*pitch;
-    if(r%5===0){x.globalAlpha=1;x.fillStyle='#9096b3';x.fillText(r,gx-10,y+sq)}
-    for(let c=0;c<52;c++){
-      const st=bd(b,r)+c*7*DAY,en=c===51?bd(b,r+1):st+7*DAY,fut=now<st;
-      let col='#2e3453';
-      R.forEach(z=>{if(hit(z,b,r,c))col=z.p.color});
-      if(!fut){lived++;if(now<en){cur=[r,c];if(col==='#2e3453')col='#e8e6f2'}}
-      x.globalAlpha=fut?.35:1;x.fillStyle=col;box(gx+c*pitch,y,sq,1.5);
-    }
+const PAGES = [
+  {
+    name: "Life in Weeks",
+    url:  "life-in-weeks.html",     // file name in the same folder
+    icon: "▦",                      // any character or emoji, or an image path like "img/life.png"
+    desc: "Your life, one week at a time"
+  },
+  {
+    name: "Travel Planner",
+    url:  "travel-planner.html",
+    icon: "✈",
+    desc: "Plan trips and track the days"
   }
-  EV.forEach((ev,k)=>{
-    const r=Math.floor(k/52),c=k%52;
-    x.globalAlpha=bd(b,r)+c*7*DAY>now?.85:1;x.fillStyle=ev.color;
-    dot(gx+c*pitch+sq/2,top+r*pitch+sq/2,sq*.52);
-  });
-  x.globalAlpha=1;
-  if(cur){x.strokeStyle='#8fb4ff';x.lineWidth=2.5;x.strokeRect(gx+cur[1]*pitch-2,top+cur[0]*pitch-2,sq+4,sq+4)}
-  const seen=new Set(S.showTitles===false?[...EV.values()]:[]);x.font='600 15px '+SANS;x.textAlign='left';
-  EV.forEach((ev,k)=>{
-    if(seen.has(ev))return;seen.add(ev);
-    const n=ev.name.trim();if(!n)return;
-    const r=Math.floor(k/52),c=k%52,w=x.measureText(n).width+16,h=24;
-    const bx=Math.max(gx,Math.min(gx+c*pitch+sq/2-w/2,W-P-w)),by=top+r*pitch-h-3;
-    x.fillStyle='rgba(21,24,38,.92)';x.fillRect(bx,by,w,h);
-    x.fillStyle=ev.color;x.fillRect(bx,by,3,h);
-    x.fillStyle='#e8e6f2';x.fillText(n,bx+10,by+17);
-  });
-  x.textAlign='left';
-  x.fillStyle='#e8e6f2';x.font='700 64px '+SERIF;x.fillText('My life in weeks',P,112);
-  x.fillStyle='#9096b3';x.font='26px '+SANS;
-  x.fillText(`${lived.toLocaleString()} of ${(S.years*52).toLocaleString()} weeks lived (${Math.min(100,Math.round(lived/(S.years*52)*100))}%)`,P,164);
-  x.font='20px '+SANS;x.fillText('Each square is one week. Each row is one year.',P,200);
-  x.font='22px '+SANS;
-  items.forEach(it=>{
-    const y=legY+it.l*40;x.fillStyle=it.c;
-    if(it.round)dot(it.x+9,y-7,9);else box(it.x,y-16,18,3);
-    if(it.now){x.strokeStyle='#8fb4ff';x.lineWidth=2;x.strokeRect(it.x-1.5,y-17.5,21,21)}
-    x.fillStyle='#c9c7da';x.fillText(it.n,it.x+30,y);
-  });
-  return cv;
-}
-async function imgAction(share){
-  const m=$('#imgMsg');
-  if(!parse(S.birthDate)){m.textContent='Enter your birth date first.';return}
-  m.textContent='Creating image…';
-  try{
-    const blob=await new Promise(res=>makeImage().then(cv=>cv.toBlob(res,'image/png')));
-    if(!blob)throw new Error('blob');
-    const file=new File([blob],'my-life-in-weeks.png',{type:'image/png'});
-    if(share){await navigator.share({files:[file],title:'My life in weeks'});m.textContent=''}
-    else{await saveFile(file.name,blob);m.textContent='Saved my-life-in-weeks.png.'}
-  }catch(err){m.textContent=err&&(err.name==='AbortError'||err.code==='declined')?'':'Couldn’t create the image. Try again.'}
-}
-$('#imgDownload').onclick=()=>imgAction(0);
-$('#imgShare').onclick=()=>imgAction(1);
-try{if(!window.claude&&navigator.canShare&&navigator.canShare({files:[new File([''],'a.png',{type:'image/png'})]}))$('#imgShare').hidden=false}catch(e){}
+  // To add another page, copy a block above, add a comma after the previous one,
+  // and change the values.
+];
 
-$('#birth').max=new Date().toISOString().slice(0,10);
-try{const t=localStorage.getItem('life-in-weeks');if(t)S=norm(JSON.parse(t))}catch(e){}
-sync();
+/* ==========================================================
+   Page builder (no need to edit below)
+   ========================================================== */
+document.title = SITE.title;
+document.getElementById("site-title").textContent = SITE.title;
+document.getElementById("site-subtitle").textContent = SITE.subtitle;
+document.getElementById("site-footer").textContent = SITE.footer;
+
+const grid = document.getElementById("grid");
+PAGES.forEach(p => {
+  const a = document.createElement("a");
+  a.className = "tile";
+  a.href = p.url;
+
+  const icon = document.createElement("span");
+  icon.className = "icon";
+  if (/\.(png|jpe?g|gif|svg|webp)$/i.test(p.icon)) {
+    const img = document.createElement("img");
+    img.src = p.icon; img.alt = "";
+    icon.appendChild(img);
+  } else {
+    icon.textContent = p.icon;
+  }
+
+  const name = document.createElement("span");
+  name.className = "name";
+  name.textContent = p.name;
+
+  a.append(icon, name);
+  if (p.desc) {
+    const d = document.createElement("span");
+    d.className = "desc";
+    d.textContent = p.desc;
+    a.appendChild(d);
+  }
+  grid.appendChild(a);
+});
+
+/* Matrix rain */
+(function () {
+  const canvas = document.getElementById("rain");
+  const ctx = canvas.getContext("2d");
+  const chars = "ｱｲｳｴｵｶｷｸｹｺｻｼｽｾｿﾀﾁﾂﾃﾄﾅﾆﾇﾈﾉﾊﾋﾌﾍﾎﾏﾐﾑﾒﾓﾔﾕﾖﾗﾘﾙﾚﾛﾜﾝ0123456789".split("");
+  const size = 16;
+  let drops = [];
+
+  function resize() {
+    canvas.width = innerWidth;
+    canvas.height = innerHeight;
+    drops = Array.from({ length: Math.ceil(canvas.width / size) },
+                       () => Math.floor(Math.random() * -canvas.height / size));
+    ctx.fillStyle = "#000";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+  }
+
+  function draw() {
+    ctx.fillStyle = "rgba(0, 0, 0, .08)";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.font = size + "px monospace";
+    drops.forEach((y, i) => {
+      const ch = chars[Math.floor(Math.random() * chars.length)];
+      ctx.fillStyle = Math.random() > .975 ? "#d8ffe0" : "#00ff41";
+      ctx.fillText(ch, i * size, y * size);
+      drops[i] = (y * size > canvas.height && Math.random() > .975) ? 0 : y + 1;
+    });
+  }
+
+  addEventListener("resize", resize);
+  resize();
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    for (let i = 0; i < 40; i++) draw();   // single static frame
+  } else {
+    setInterval(draw, 50);
+  }
+})();
 </script>
 </body>
 </html>
